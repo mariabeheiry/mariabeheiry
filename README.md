@@ -15,4 +15,4 @@ Final-year Software Engineering student at Ain Shams University, focused on DevO
 - **[ansible-vm-automation](https://github.com/mariabeheiry/ansible-vm-automation)** - Ansible playbooks that provision and configure a Linux VM with Nginx and MySQL.
 - **[Hotel-Management-System-Containerized-Web-App](https://github.com/mariabeheiry/Hotel-Management-System-Containerized-Web-App)** - ASP.NET Core app containerized with Docker and orchestrated with SQL Server on Docker Compose.
 
-Next up: AWS certification. Reach me at maria.alaa.beheiry.6207@gmail.com
+Reach me at maria.alaa.beheiry.6207@gmail.com
